@@ -27,3 +27,5 @@ dist-ssr
 .vercel
 
 .github/modernize/.runtime/
+
+/public/api/orders
