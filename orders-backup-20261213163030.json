@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "order_id": "A1",
+    "order_date": "2025-01-10",
+    "category": "Tech",
+    "product": "Mouse",
+    "region": "West",
+    "segment": "Consumer",
+    "sales": 40,
+    "quantity": 2,
+    "discount": 0,
+    "profit": 10
+  },
+  {
+    "id": 2,
+    "order_id": "A2",
+    "order_date": "2025-02-12",
+    "category": "Furniture",
+    "product": "Chair",
+    "region": "East",
+    "segment": "Corporate",
+    "sales": 120,
+    "quantity": 1,
+    "discount": 0.2,
+    "profit": 15
+  }
+]
